@@ -44,10 +44,9 @@ cp example.env .env
 */10 * * * * cd ai-crypto-trader/ && bash batch_runner.sh >> logs/cron.log 2>&1
 ```
 
-
 ## Donations
 
-If you find this project useful, you can support its development with Bitcoin (native SegWit):
+If you find this project useful, you can support its development with Bitcoin.
 
 ```
 bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d
@@ -55,7 +54,7 @@ bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d
 
 Scan or tap:
 
-![Bitcoin donation QR code](.github/qrcode.png)
+![Bitcoin donation QR code](bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d.png)
 
 ## Disclaimer
 
